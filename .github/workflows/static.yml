@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SmartLedger – বাংলাদেশের সেরা বিলিং, স্টক, অ্যাকাউন্টিং, ওয়ারেন্টি, এইচআরএমএস সফটওয়্যার। নতুন ব্যবসার জন্য পারফেক্ট সলিউশন।">
+    <meta name="keywords" content="SmartLedger, বিলিং সফটওয়্যার, পস সফটওয়্যার, স্টক ম্যানেজমেন্ট, ওয়ারেন্টি সফটওয়্যার, এইচআরএমএস, অ্যাকাউন্টিং সফটওয়্যার বাংলাদেশ">
+    <title>SmartLedger ® – আপনার ব্যবসার জন্য সম্পূর্ণ বাংলা বিলিং ও অ্যাকাউন্টিং সফটওয়্যার</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700;900&family=Kalam:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons & Bootstrap -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    
+    <style>
+        :root {
+            --primary: #0066FF;
+            --secondary: #FF6B00;
+            --success: #00d25b;
+            --dark: #1a1a2e;
+            --light: #f8f9fa;
+            --gray: #636e72;
+            --dashboard-blue: #74b9ff;
+            --dashboard-green: #00b894;
+            --dashboard-yellow: #fdcb6e;
+            --dashboard-pink: #e84393;
+            --dashboard-purple: #a29bfe;
+            --dashboard-indigo: #5c6bc0;
+            --dashboard-teal: #4db6ac;
+            --dashboard-orange: #ffb74d;
+            --dashboard-red: #ff6b6b;
+            --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-success: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --gradient-warning: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            --gradient-premium: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+            --gradient-tech: linear-gradient(135deg, #00b894 0%, #00a085 100%);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', 'Hind Siliguri', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #2d3436;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5 { 
+            font-family: 'Hind Siliguri', sans-serif; 
+            font-weight: 800;
+            line-height: 1.3;
+        }
+        
+        /* Premium Navbar */
+        .navbar {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+            transition: all 0.4s ease;
+        }
+        
+        .navbar.scrolled {
+            padding: 10px 0;
+            background: rgba(255, 255, 255, 0.98) !important;
+        }
+        
+        .navbar-brand { 
+            display: flex;
+            align-items: center;
+        }
+        
+        .navbar-brand img { 
+            height: 50px; 
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(116, 185, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .navbar-brand:hover img {
+            transform: scale(1.05);
+            box-shadow: 0 12px 35px rgba(116, 185, 255, 0.4);
+        }
+        
+        .brand-text {
+            font-size: 1.8rem;
+            font-weight: 900;
+            background: var(--gradient-tech);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-left: 12px;
+        }
+        
+        .nav-link {
+            font-weight: 600;
+            color: #2d3436 !important;
+            margin: 0 8px;
+            padding: 8px 16px !important;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .nav-link:hover {
+            background: rgba(0, 184, 148, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-tech);
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+            border-radius: 3px;
+        }
+        
+        .nav-link:hover::after {
+            width: 80%;
+        }
+        
+        /* Premium Hero Section */
+        .hero {
+            background: var(--gradient-tech) !important;
+            color: white !important;
+            padding: 200px 0 120px;
+            position: relative;
+            overflow: hidden;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(1deg); }
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: 4rem;
+            text-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: textGlow 3s ease-in-out infinite alternate;
+        }
+        
+        @keyframes textGlow {
+            0% { text-shadow: 0 0 20px rgba(255, 255, 255, 0.5); }
+            100% { text-shadow: 0 0 30px rgba(255, 255, 255, 0.8), 0 0 40px rgba(255, 255, 255, 0.6); }
+        }
+        
+        .hero .lead {
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+        }
+        
+        .btn-premium {
+            padding: 18px 45px;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            border: none;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .btn-premium::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: all 0.6s ease;
+        }
+        
+        .btn-premium:hover::before {
+            left: 100%;
+        }
+        
+        .btn-premium:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .btn-light-premium {
+            background: rgba(255, 255, 255, 0.95);
+            color: var(--dashboard-green);
+            backdrop-filter: blur(10px);
+        }
+        
+        .btn-warning-premium {
+            background: var(--gradient-warning);
+            color: white;
+        }
+        
+        .hero-dashboard {
+            margin-top: 4rem;
+            position: relative;
+        }
+        
+        .hero-dashboard img {
+            border-radius: 20px;
+            box-shadow: 
+                0 25px 50px rgba(0, 0, 0, 0.3),
+                0 0 0 1px rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            transform: perspective(1000px) rotateX(5deg) rotateY(-5deg);
+            transition: all 0.5s ease;
+            animation: floatDashboard 8s ease-in-out infinite;
+        }
+        
+        @keyframes floatDashboard {
+            0%, 100% { transform: perspective(1000px) rotateX(5deg) rotateY(-5deg) translateY(0px); }
+            50% { transform: perspective(1000px) rotateX(3deg) rotateY(-3deg) translateY(-20px); }
+        }
+        
+        .hero-dashboard:hover img {
+            transform: perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1.02);
+        }
+        
+        /* Premium Counter Section */
+        .counter-section {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 80px 0;
+            position: relative;
+        }
+        
+        .counter-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--dashboard-green), transparent);
+        }
+        
+        .counter-item {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .counter-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            background: rgba(255, 255, 255, 0.95);
+        }
+        
+        .counter {
+            font-size: 3.5rem;
+            font-weight: 900;
+            background: var(--gradient-tech);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        /* Premium Features Section */
+        .features-section {
+            padding: 30px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            position: relative;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        
+        .section-title h2 {
+            font-size: 3.5rem;
+            background: var(--gradient-tech);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+        
+        .section-title .lead {
+            font-size: 1.3rem;
+            color: #636e72;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .feature-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 
+                0 15px 35px rgba(0, 0, 0, 0.1),
+                0 0 0 1px rgba(255, 255, 255, 0.8);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            height: 100%;
+            text-align: center;
+        }
+        
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient-tech);
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+        
+        .feature-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 
+                0 25px 50px rgba(0, 0, 0, 0.15),
+                0 0 0 1px rgba(255, 255, 255, 0.9);
+        }
+        
+        .feature-icon {
+            font-size: 4rem;
+            margin-bottom: 25px;
+            display: inline-block;
+            padding: 20px;
+            border-radius: 20px;
+            background: var(--gradient-tech);
+            color: white;
+            box-shadow: 0 10px 25px rgba(0, 184, 148, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card:hover .feature-icon {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 15px 35px rgba(0, 184, 148, 0.4);
+        }
+        
+        .feature-card h4 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #2d3436;
+        }
+        
+        .feature-card p {
+            color: #636e72;
+            line-height: 1.6;
+        }
+        
+        /* NEW: Showroom Specific Features */
+        .showroom-features {
+            padding: 100px 0;
+            background: var(--gradient-tech);
+            color: white;
+        }
+        
+        .showroom-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            transition: all 0.4s ease;
+            height: 100%;
+            text-align: center;
+            color: #2d3436;
+        }
+        
+        .showroom-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.2);
+        }
+        
+        .showroom-icon {
+            font-size: 3.5rem;
+            margin-bottom: 25px;
+            display: inline-block;
+            padding: 20px;
+            border-radius: 50%;
+            background: var(--gradient-tech);
+            color: white;
+            box-shadow: 0 10px 25px rgba(0, 184, 148, 0.3);
+        }
+        
+        /* Package Selector Styles */
+        .package-selector {
+            margin-bottom: 3rem;
+        }
+
+        .package-selector .btn-group {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 50px;
+            padding: 5px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .package-selector .btn {
+            border-radius: 50px !important;
+            padding: 12px 25px;
+            font-weight: 600;
+            border: none !important;
+            color: rgba(255, 255, 255, 0.8);
+            transition: all 0.3s ease;
+        }
+
+        .package-selector .btn-check:checked + .btn {
+            background: var(--gradient-tech);
+            color: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .savings-badge {
+            background: var(--gradient-success);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gradient-premium);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            z-index: 10;
+            box-shadow: 0 5px 15px rgba(250, 112, 154, 0.3);
+        }
+
+        .installation-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            padding: 0;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            overflow: hidden;
+        }
+
+        .installation-header {
+            background: var(--gradient-tech);
+            color: white;
+            padding: 30px;
+        }
+
+        .installation-body {
+            padding: 40px 30px;
+        }
+
+        .installation-price {
+            font-size: 3rem;
+            font-weight: 900;
+            background: var(--gradient-tech);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 20px 0;
+        }
+
+        .price small {
+            font-size: 1rem;
+            font-weight: 500;
+            color: #636e72;
+        }
+
+        /* Premium Pricing Section */
+        .pricing-section {
+            padding: 120px 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            position: relative;
+            color: white;
+        }
+        
+        .pricing-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="rgba(255,255,255,0.05)" points="0,1000 1000,0 1000,1000"/></svg>');
+        }
+        
+        .pricing-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-radius: 25px;
+            padding: 0;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #2d3436;
+        }
+        
+        .pricing-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: var(--gradient-tech);
+        }
+        
+        .pricing-card.popular {
+            transform: scale(1.05);
+            box-shadow: 0 35px 60px rgba(0, 0, 0, 0.3);
+            z-index: 10;
+        }
+        
+        .pricing-card.popular::before {
+            background: var(--gradient-premium);
+            height: 8px;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-20px) scale(1.02);
+            box-shadow: 0 40px 70px rgba(0, 0, 0, 0.25);
+        }
+        
+        .pricing-header {
+            padding: 40px 30px 30px;
+            text-align: center;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+        
+        .pricing-card.popular .pricing-header {
+            background: var(--gradient-premium);
+            color: white;
+        }
+        
+        .pricing-body {
+            padding: 40px 30px;
+        }
+        
+        .price {
+            font-size: 3.5rem;
+            font-weight: 900;
+            background: var(--gradient-tech);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 20px 0;
+        }
+        
+        .pricing-card.popular .price {
+            background: linear-gradient(135deg, #000000 0%, #f8f9fa 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+        }
+        
+        .feature-list li {
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+        }
+        
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .feature-list li i {
+            color: var(--dashboard-green);
+            margin-right: 12px;
+            font-size: 1.2rem;
+        }
+        
+        /* Premium Floating WhatsApp */
+        .floating-wp {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--gradient-success);
+            color: white;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            box-shadow: 0 15px 35px rgba(37, 211, 102, 0.4);
+            z-index: 9999;
+            animation: pulse 2s infinite, float 3s ease-in-out infinite;
+            transition: all 0.3s ease;
+        }
+        
+        .floating-wp:hover {
+            transform: scale(1.1);
+            box-shadow: 0 20px 45px rgba(37, 211, 102, 0.6);
+        }
+        
+        /* Premium Footer */
+        footer {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            padding: 80px 0 30px;
+            position: relative;
+        }
+        
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--dashboard-green), transparent);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .hero h1 { font-size: 3.5rem; }
+            .section-title h2 { font-size: 3rem; }
+        }
+        
+        @media (max-width: 992px) {
+            .hero h1 { font-size: 3rem; }
+            .hero .lead { font-size: 1.3rem; }
+            .pricing-card.popular { transform: none; margin: 20px 0; }
+            .brand-text { font-size: 1.5rem; }
+        }
+        
+        @media (max-width: 768px) {
+            .hero { padding: 150px 0 80px; min-height: auto; }
+            .hero h1 { font-size: 2.5rem; }
+            .hero .lead { font-size: 1.1rem; }
+            .btn-premium { padding: 15px 35px; font-size: 1.1rem; }
+            .counter { font-size: 2.5rem; }
+            .section-title h2 { font-size: 2.5rem; }
+        }
+        
+        @media (max-width: 576px) {
+            .hero h1 { font-size: 2rem; }
+            .hero .lead { font-size: 1rem; }
+            .brand-text { font-size: 1.3rem; }
+            .counter { font-size: 2rem; }
+            .floating-wp { width: 60px; height: 60px; font-size: 1.8rem; bottom: 20px; right: 20px; }
+        }
+        
+        /* Custom Animations */
+        [data-aos] {
+            opacity: 0;
+            transition: all 0.8s ease;
+        }
+        
+        [data-aos].aos-animate {
+            opacity: 1;
+        }
+        
+        .fade-up {
+            transform: translateY(50px);
+        }
+        
+        .fade-up.aos-animate {
+            transform: translateY(0);
+        }
+        
+        .fade-down {
+            transform: translateY(-50px);
+        }
+        
+        .fade-down.aos-animate {
+            transform: translateY(0);
+        }
+        
+        .fade-left {
+            transform: translateX(-50px);
+        }
+        
+        .fade-left.aos-animate {
+            transform: translateX(0);
+        }
+        
+        .fade-right {
+            transform: translateX(50px);
+        }
+        
+        .fade-right.aos-animate {
+            transform: translateX(0);
+        }
+        
+        .zoom-in {
+            transform: scale(0.9);
+        }
+        
+        .zoom-in.aos-animate {
+            transform: scale(1);
+        }
+        
+        /* Protection Styles */
+        .protection-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 99999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 2rem;
+            text-align: center;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Protection Overlay -->
+    <div class="protection-overlay" id="protectionOverlay">
+        <div>
+            <i class="fas fa-shield-alt mb-4" style="font-size: 4rem;"></i>
+            <h3>এই পেজ সুরক্ষিত</h3>
+            <p>কোনো ধরনের ইনস্পেক্ট বা কোড দেখা সম্ভব নয়</p>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/8801757993536?text=আসসালামু আলাইকুম,%20SmartLedger%20সফটওয়্যার%20সম্পর্কে%20জানতে%20চাই" class="floating-wp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Premium Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="https://demo.smartledger.top/backend/images/left-logo.png" alt="SmartLedger">
+                <span class="brand-text">SmartLedger</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li><a class="nav-link fw-bold" href="#features">ফিচার</a></li>
+                    <li><a class="nav-link fw-bold" href="#showroom">শোরুম ফিচার</a></li>
+                    <li><a class="nav-link fw-bold" href="#demo">ডেমো</a></li>
+                    <li><a class="nav-link fw-bold" href="#pricing">মূল্য</a></li>
+                    <li><a class="nav-link fw-bold" href="#contact">যোগাযোগ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Premium Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="hero-content">
+                        <h1>SmartLedger – আপনার শোরুমের ডিজিটাল পার্টনার</h1>
+                        <p class="lead">কম্পিউটার, মোবাইল ও ইলেকট্রনিক্স শোরুমের জন্য বিশেষায়িত বাংলা সফটওয়্যার</p>
+                        
+                        <div class="mt-5">
+                            <a href="https://demo.smartledger.top" target="_blank" class="btn btn-light-premium btn-premium mx-2 mb-3">
+                                <i class="fas fa-play-circle"></i> লাইভ ডেমো দেখুন
+                            </a>
+                            <a href="https://wa.me/8801757993536" class="btn btn-warning-premium btn-premium mx-2 mb-3">
+                                <i class="fab fa-whatsapp"></i> 01757-993536
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="hero-dashboard text-center">
+                        <img src="https://demo.smartledger.top/backend/images/demo.jpeg" class="img-fluid" alt="SmartLedger Dashboard" style="max-width: 90%;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Counter Section -->
+    <!-- <section class="counter-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="counter-item">
+                        <span class="counter">১০০%</span>
+                        <p>সত্যিকারের ডেমো</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="counter-item">
+                        <span class="counter">২৪/৭</span>
+                        <p>সাপোর্ট Available</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="counter-item">
+                        <span class="counter">৩০ দিন</span>
+                        <p>মানি ব্যাক গ্যারান্টি</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="counter-item">
+                        <span class="counter">লাইফটাইম</span>
+                        <p>ফ্রি আপডেট</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Premium Features Section -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>SmartLedger এ যা পাবেন</h2>
+                <p class="lead">আপনার ব্যবসার জন্য প্রয়োজনীয় সবকিছু এক জায়গায়</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="feature-card">
+                        <i class="fas fa-bolt feature-icon"></i>
+                        <h4>সুপার ফাস্ট বিলিং</h4>
+                        <p>কয়েক সেকেন্ডে প্রফেশনাল বিল তৈরি করুন। স্বয়ংক্রিয়ভাবে স্টক আপডেট হয়।</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card">
+                        <i class="fas fa-boxes feature-icon"></i>
+                        <h4>স্মার্ট স্টক ম্যানেজমেন্ট</h4>
+                        <p>রিয়েল-টাইম স্টক আপডেট ও লো-স্টক অ্যালার্ট। বারকোড সাপোর্ট সহ।</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card">
+                        <i class="fas fa-wrench feature-icon"></i>
+                        <h4>কম্পিউটার সার্ভিসিং</h4>
+                        <p>রিপেয়ার ট্র্যাকিং ও ওয়ারেন্টি ম্যানেজমেন্ট। গ্রাহক নোটিফিকেশন।</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="feature-card">
+                        <i class="fas fa-file-invoice-dollar feature-icon"></i>
+                        <h4>অটোমেটিক অ্যাকাউন্টিং</h4>
+                        <p>স্বয়ংক্রিয়ভাবে লেনদেন রেকর্ড হয়। প্রফিট-লস ক্যালকুলেশন।</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card">
+                        <i class="fas fa-users feature-icon"></i>
+                        <h4>গ্রাহক ও সরবরাহকারী ব্যবস্থাপনা</h4>
+                        <p>সম্পূর্ণ লেজার সিস্টেম। বাকি হিসাব ট্র্যাকিং।</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card">
+                        <i class="fas fa-chart-line feature-icon"></i>
+                        <h4>বিস্তারিত রিপোর্ট</h4>
+                        <p>বিক্রয়, লাভ-ক্ষতি, স্টক - সব রিপোর্ট। গ্রাফ ও চার্ট সহ।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW: Showroom Specific Features -->
+    <section class="showroom-features" id="showroom">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2 style="background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">শোরুমের জন্য বিশেষ ফিচার</h2>
+                <p class="lead" style="color: rgba(255, 255, 255, 0.9);">কম্পিউটার, মোবাইল ও ইলেকট্রনিক্স শোরুমের জন্য বিশেষায়িত সমাধান</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="showroom-card">
+                        <i class="fas fa-laptop showroom-icon"></i>
+                        <h4>কম্পিউটার শোরুম ম্যানেজমেন্ট</h4>
+                        <p>কম্পিউটার, ল্যাপটপ, একসেসরিজের জন্য বিশেষায়িত স্টক ম্যানেজমেন্ট। ব্র্যান্ড, মডেল ও স্পেসিফিকেশন ট্র্যাকিং।</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="showroom-card">
+                        <i class="fas fa-mobile-alt showroom-icon"></i>
+                        <h4>মোবাইল শোরুম সলিউশন</h4>
+                        <p>স্মার্টফোন, ট্যাবলেট ও একসেসরিজের জন্য বিশেষ ব্যবস্থাপনা। IMEI ট্র্যাকিং, ওয়ারেন্টি ম্যানেজমেন্ট।</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="showroom-card">
+                        <i class="fas fa-tv showroom-icon"></i>
+                        <h4>ইলেকট্রনিক্স শোরুম সিস্টেম</h4>
+                        <p>টিভি, ফ্রিজ, এসি ও অন্যান্য ইলেকট্রনিক্স পণ্যের জন্য বিশেষ ব্যবস্থাপনা। সিরিয়াল নম্বর ট্র্যাকিং।</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="showroom-card">
+                        <i class="fas fa-tools showroom-icon"></i>
+                        <h4>সার্ভিস সেন্টার ম্যানেজমেন্ট</h4>
+                        <p>রিপেয়ার ট্র্যাকিং, টেকনিশিয়ান ম্যানেজমেন্ট, স্পেয়ার পার্টস ইনভেন্টরি, সার্ভিস চার্জ ক্যালকুলেশন।</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="showroom-card">
+                        <i class="fas fa-shield-alt showroom-icon"></i>
+                        <h4>ওয়ারেন্টি ও গ্যারান্টি ম্যানেজমেন্ট</h4>
+                        <p>পণ্যের ওয়ারেন্টি ট্র্যাকিং, এক্সটেন্ডেড ওয়ারেন্টি ম্যানেজমেন্ট, গ্যারান্টি ক্লেইম প্রসেসিং।</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="showroom-card">
+                        <i class="fas fa-barcode showroom-icon"></i>
+                        <h4>বারকোড ও স্ক্যানার সাপোর্ট</h4>
+                        <p>বারকোড জেনারেশন, স্ক্যানার সাপোর্ট, দ্রুত প্রোডাক্ট আইডেন্টিফিকেশন, ইনভেন্টরি কাউন্টিং।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="counter-section" id="demo">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h2 class="mb-4">বিনামূল্যে ট্রায়াল নিন</h2>
+                    <p class="lead mb-4">আমাদের ডেমো ভার্সনে আপনি সম্পূর্ণ সফটওয়্যার টেস্ট করতে পারবেন। আসল ডাটা দিয়ে দেখুন কিভাবে আপনার শোরুম পরিচালনা করবেন।</p>
+                    <ul class="list-unstyled mb-4">
+                        <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> সম্পূর্ণ ফাংশনাল ডেমো</li>
+                        <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> রিয়েল-টাইম ডাটা এন্ট্রি</li>
+                        <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> সমস্ত মডিউল এক্সেস</li>
+                        <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> কোনো ক্রেডিট কার্ড প্রয়োজন নেই</li>
+                    </ul>
+                    <a href="https://demo.smartledger.top" target="_blank" class="btn btn-premium btn-primary">
+                        <i class="fas fa-external-link-alt"></i> ডেমো এক্সেস করুন
+                    </a>
+                </div>
+                <div class="col-lg-6 text-center" data-aos="fade-left" data-aos-delay="200">
+                    <img src="https://demo.smartledger.top/backend/images/2201.jpeg" class="img-fluid rounded shadow-lg" alt="Demo Screenshot" style="max-height: 500px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2 style="background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">সহজ ও সাশ্রয়ী মূল্য</h2>
+                <p class="lead" style="color: rgba(255, 255, 255, 0.9);">সব প্যাকেজে সমস্ত ফিচার আনলিমিটেড</p>
+            </div>
+            
+            <!-- Package Type Selector -->
+            <div class="package-selector text-center mb-5" data-aos="fade-up" data-aos-delay="100">
+                <div class="btn-group" role="group">
+                    <input type="radio" class="btn-check" name="package-type" id="monthly" autocomplete="off" checked>
+                    <label class="btn btn-outline-light" for="monthly">
+                        <i class="fas fa-calendar-alt me-2"></i>মাসিক
+                    </label>
+                    
+                    <input type="radio" class="btn-check" name="package-type" id="yearly" autocomplete="off">
+                    <label class="btn btn-outline-light" for="yearly">
+                        <i class="fas fa-calendar-star me-2"></i>বার্ষিক (সাশ্রয়ী)
+                    </label>
+                    
+                    <input type="radio" class="btn-check" name="package-type" id="three-year" autocomplete="off">
+                    <label class="btn btn-outline-light" for="three-year">
+                        <i class="fas fa-crown me-2"></i>৩ বছর (স্পেশাল অফার)
+                    </label>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <!-- Package 1 - Most Popular -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pricing-card popular">
+                        <span class="popular-badge">সবচেয়ে জনপ্রিয়</span>
+                        <div class="pricing-header">
+                            <h3>প্রিমিয়াম প্যাকেজ</h3>
+                            <p>সব ফিচার + প্রায়োরিটি সাপোর্ট</p>
+                        </div>
+                        <div class="pricing-body">
+                            <!-- Monthly Price -->
+                            <div class="price monthly-price">৳ ৪০০<small>/মাস</small></div>
+                            
+                            <!-- Yearly Price -->
+                            <div class="price yearly-price d-none">৳ ৪,০০০<small>/বছর</small></div>
+                            
+                            <!-- 3 Year Price -->
+                            <div class="price three-year-price d-none">৳ ১০,০০০<small>/৩ বছর</small></div>
+                            
+                            <div class="savings-badge monthly-savings">
+                                <i class="fas fa-bolt"></i> মাসিক পেমেন্ট
+                            </div>
+                            <div class="savings-badge yearly-savings d-none">
+                                <i class="fas fa-gem"></i> ৪০০ টাকা সাশ্রয়
+                            </div>
+                            <div class="savings-badge three-year-savings d-none">
+                                <i class="fas fa-crown"></i> ২,০০০ টাকা সাশ্রয়
+                            </div>
+                            
+                            <ul class="feature-list">
+                                <li><i class="fas fa-check"></i> ১টি ব্রাঞ্চ</li>
+                                <li><i class="fas fa-check"></i> আনলিমিটেড বিলিং</li>
+                                <li><i class="fas fa-check"></i> সম্পূর্ণ অ্যাকাউন্টিং</li>
+                                <li><i class="fas fa-check"></i> স্টক ম্যানেজমেন্ট</li>
+                                <li><i class="fas fa-check"></i> ওয়ারেন্টি সিস্টেম</li>
+                                <li><i class="fas fa-check"></i> সার্ভিসিং মডিউল</li>
+                                <li><i class="fas fa-check"></i> এইচআরএমএস</li>
+                                <li><i class="fas fa-check"></i> <strong>প্রায়োরিটি সাপোর্ট</strong></li>
+                            </ul>
+                            
+                            <!-- Monthly Button -->
+                            <a href="https://wa.me/8801757993536?text=প্রিমিয়াম%20প্যাকেজ%20(মাসিক)%20নিতে%20চাই" class="btn btn-warning-premium w-100 btn-premium monthly-btn">
+                                <i class="fas fa-shopping-cart"></i> সবচেয়ে জনপ্রিয়
+                            </a>
+                            
+                            <!-- Yearly Button -->
+                            <a href="https://wa.me/8801757993536?text=প্রিমিয়াম%20প্যাকেজ%20(বার্ষিক)%20নিতে%20চাই" class="btn btn-warning-premium w-100 btn-premium yearly-btn d-none">
+                                <i class="fas fa-shopping-cart"></i> বার্ষিক কিনুন
+                            </a>
+                            
+                            <!-- 3 Year Button -->
+                            <a href="https://wa.me/8801757993536?text=প্রিমিয়াম%20প্যাকেজ%20(৩%20বছর)%20নিতে%20চাই" class="btn btn-warning-premium w-100 btn-premium three-year-btn d-none">
+                                <i class="fas fa-crown"></i> ৩ বছরের অফার
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+               
+            <!-- One Time Installation -->
+            <div class="row justify-content-center mt-5" data-aos="fade-up">
+                <div class="col-lg-8">
+                    <div class="installation-card text-center">
+                        <div class="installation-header">
+                            <h4>ওয়ান-টাইম সেটআপ ফি</h4>
+                            <p class="mb-0">প্রথমবার ইনস্টলেশন ও কনফিগারেশনের জন্য</p>
+                        </div>
+                        <div class="installation-body">
+                            <div class="installation-price">৳ ২,০০০</div>
+                            <p class="text-muted mb-4">একবার মাত্র দিতে হবে, এরপর শুধু প্যাকেজ ফি</p>
+                            <a href="https://wa.me/8801757993536?text=সেটআপ%20ফি%20ও%20প্যাকেজ%20নিতে%20চাই" class="btn btn-success btn-premium">
+                                <i class="fas fa-tools"></i> সেটআপ + প্যাকেজ নিন
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5" data-aos="fade-up">
+                <p style="color: rgba(255, 255, 255, 0.8);">সব প্যাকেজে সমস্ত ফিচার অন্তর্ভুক্ত + ফ্রি বেসিক ট্রেনিং</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="counter-section text-center">
+        <div class="container">
+            <div data-aos="zoom-in">
+                <h2 class="mb-4">আজই শুরু করুন</h2>
+                <p class="lead mb-5">বিনামূল্যে ডেমো দেখুন অথবা সরাসরি অর্ডার করুন</p>
+                <a href="https://demo.smartledger.top" target="_blank" class="btn btn-light-premium btn-premium mx-2 mb-3">ফ্রি ডেমো</a>
+                <a href="https://wa.me/8801757993536" class="btn btn-warning-premium btn-premium mx-2 mb-3">
+                    <i class="fab fa-whatsapp"></i> হোয়াটসঅ্যাপে কথা বলুন
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4" data-aos="fade-right">
+                    <h3 class="mb-4">SmartLedger</h3>
+                    <p class="mb-4">আপনার শোরুমের জন্য সম্পূর্ণ বাংলা সফটওয়্যার সলিউশন</p>
+                    <p><i class="fas fa-phone me-2"></i> 01757-993536</p>
+                    <p><i class="fab fa-whatsapp me-2"></i> 01757-993536</p>
+                    <p><i class="fas fa-envelope me-2"></i> info@smartledger.top</p>
+                </div>
+                <div class="col-lg-6 text-lg-end" data-aos="fade-left">
+                    <h5 class="mb-4">দ্রুত লিংক</h5>
+                    <p><a href="#features" class="text-light text-decoration-none me-3">ফিচার</a></p>
+                    <p><a href="#showroom" class="text-light text-decoration-none me-3">শোরুম ফিচার</a></p>
+                    <p><a href="#demo" class="text-light text-decoration-none me-3">ডেমো</a></p>
+                    <p><a href="#pricing" class="text-light text-decoration-none me-3">মূল্য</a></p>
+                    <p class="mt-5">&copy; 2025 SmartLedger. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Package Type Switching
+        document.addEventListener('DOMContentLoaded', function() {
+            const packageRadios = document.querySelectorAll('input[name="package-type"]');
+            
+            packageRadios.forEach(radio => {
+                radio.addEventListener('change', function() {
+                    const type = this.id;
+                    
+                    // Hide all price elements first
+                    document.querySelectorAll('.monthly-price, .yearly-price, .three-year-price').forEach(el => {
+                        el.classList.add('d-none');
+                    });
+                    
+                    document.querySelectorAll('.monthly-btn, .yearly-btn, .three-year-btn').forEach(el => {
+                        el.classList.add('d-none');
+                    });
+                    
+                    document.querySelectorAll('.monthly-savings, .yearly-savings, .three-year-savings').forEach(el => {
+                        el.classList.add('d-none');
+                    });
+                    
+                    // Show selected type
+                    document.querySelectorAll(`.${type}-price`).forEach(el => {
+                        el.classList.remove('d-none');
+                    });
+                    
+                    document.querySelectorAll(`.${type}-btn`).forEach(el => {
+                        el.classList.remove('d-none');
+                    });
+                    
+                    document.querySelectorAll(`.${type}-savings`).forEach(el => {
+                        el.classList.remove('d-none');
+                    });
+                });
+            });
+        });
+
+        // Counter animation
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200;
+
+        const animateCounter = () => {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText.replace('%', '');
+                const inc = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + inc) + (counter.innerText.includes('%') ? '%' : '');
+                    setTimeout(animateCounter, 1);
+                } else {
+                    counter.innerText = target + (counter.innerText.includes('%') ? '%' : '');
+                }
+            });
+        };
+
+        // Start counter animation when in viewport
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        counters.forEach(counter => {
+            observer.observe(counter);
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Advanced Protection System
+        (function() {
+            'use strict';
+            
+            // Detect DevTools opening
+            const devToolsDetection = {
+                init: function() {
+                    this.checkDevTools();
+                    setInterval(() => this.checkDevTools(), 1000);
+                    
+                    // Additional protection layers
+                    this.disableRightClick();
+                    this.disableKeyboardShortcuts();
+                    this.disableTextSelection();
+                    this.observeDOMChanges();
+                },
+                
+                checkDevTools: function() {
+                    const widthThreshold = window.outerWidth - window.innerWidth > 160;
+                    const heightThreshold = window.outerHeight - window.innerHeight > 160;
+                    
+                    if (widthThreshold || heightThreshold) {
+                        this.triggerProtection();
+                    }
+                },
+                
+                disableRightClick: function() {
+                    document.addEventListener('contextmenu', function(e) {
+                        e.preventDefault();
+                        devToolsDetection.showProtectionOverlay();
+                    });
+                },
+                
+                disableKeyboardShortcuts: function() {
+                    document.addEventListener('keydown', function(e) {
+                        // Disable F12, Ctrl+Shift+I, Ctrl+Shift+J, Ctrl+U
+                        if (e.key === 'F12' || 
+                            (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'J')) ||
+                            (e.ctrlKey && e.key === 'u')) {
+                            e.preventDefault();
+                            devToolsDetection.showProtectionOverlay();
+                        }
+                    });
+                },
+                
+                disableTextSelection: function() {
+                    document.addEventListener('selectstart', function(e) {
+                        e.preventDefault();
+                    });
+                },
+                
+                observeDOMChanges: function() {
+                    const observer = new MutationObserver(function(mutations) {
+                        mutations.forEach(function(mutation) {
+                            if (mutation.type === 'attributes') {
+                                devToolsDetection.showProtectionOverlay();
+                            }
+                        });
+                    });
+                    
+                    observer.observe(document.documentElement, {
+                        attributes: true,
+                        attributeFilter: ['style', 'class']
+                    });
+                },
+                
+                showProtectionOverlay: function() {
+                    const overlay = document.getElementById('protectionOverlay');
+                    overlay.style.display = 'flex';
+                    
+                    setTimeout(() => {
+                        window.location.reload();
+                    }, 2000);
+                },
+                
+                triggerProtection: function() {
+                    this.showProtectionOverlay();
+                }
+            };
+            
+            // Initialize protection
+            devToolsDetection.init();
+            
+            // Additional protection: Detect console usage
+            const originalConsole = console;
+            console = {
+                log: function() { devToolsDetection.showProtectionOverlay(); },
+                warn: function() { devToolsDetection.showProtectionOverlay(); },
+                error: function() { devToolsDetection.showProtectionOverlay(); },
+                info: function() { devToolsDetection.showProtectionOverlay(); },
+                debug: function() { devToolsDetection.showProtectionOverlay(); }
+            };
+            
+        })();
+    </script>
+</body>
+</html>
